@@ -1,0 +1,539 @@
+/* ==========================================================================
+   KINETIC — Responsive + reduced motion
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+  .hero__scroll {
+    display: none;
+  }
+}
+
+@media (max-width: 1100px) {
+  .nav__links {
+    display: none;
+  }
+
+  .nav__burger {
+    display: inline-flex;
+  }
+
+  .clubs-grid {
+    grid-template-columns: 1fr;
+    max-width: 660px;
+    margin-inline: auto;
+  }
+
+  .clubs-grid > div {
+    display: block;
+  }
+
+  .club-card__desc {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 1024px) {
+  .section-head--split,
+  .manifesto__head,
+  .membership__head,
+  .booking__head {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .section-head__aside,
+  .manifesto__intro {
+    padding-bottom: 0;
+  }
+
+  .section-head__aside p,
+  .booking__head-aside p {
+    max-width: 52ch;
+    padding-bottom: 0;
+  }
+
+  .bonus-card {
+    justify-self: start;
+    max-width: 640px;
+  }
+
+  .plans-grid {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+    margin-inline: auto;
+  }
+
+  .plan--featured {
+    margin-top: 0;
+    padding-top: clamp(30px, 4vw, 38px);
+  }
+
+  .plan__head {
+    min-height: 0;
+    margin-bottom: 6px;
+  }
+
+  .booking__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-visual {
+    min-height: 340px;
+    aspect-ratio: 16 / 10;
+  }
+
+  .booking-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0 22px;
+  }
+
+  .booking-steps > div:last-child {
+    border-bottom: 0;
+  }
+
+  .booking-steps p {
+    font-size: 0.84rem;
+  }
+}
+
+@media (max-width: 980px) {
+  .hero {
+    min-height: auto;
+    padding: 118px 0 88px;
+  }
+
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 52px;
+  }
+
+  .hero__copy {
+    max-width: 760px;
+  }
+
+  .hero__title {
+    font-size: clamp(5rem, 17vw, 9.6rem);
+  }
+
+  .hero__lede {
+    max-width: 54ch;
+  }
+
+  .hero__visual {
+    justify-self: center;
+    max-width: 430px;
+    margin-top: 12px;
+    margin-right: 0;
+  }
+
+  .hero__ghost {
+    bottom: 2vw;
+    font-size: 28vw;
+  }
+
+  .exp-grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .exp-visual-wrap {
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+  }
+
+  .exp-foot {
+    margin-top: 26px;
+  }
+
+  .diff-cell--wide,
+  .diff-cell--image {
+    grid-column: span 12;
+  }
+
+  .diff-card--image {
+    min-height: 440px;
+  }
+
+  .diff-cell--third {
+    grid-column: span 6;
+  }
+}
+
+@media (max-width: 900px) {
+  .manifesto__main {
+    grid-column: 1 / -1;
+    aspect-ratio: 4 / 3;
+  }
+
+  .manifesto__small {
+    grid-column: 7 / span 6;
+    aspect-ratio: 3 / 3.4;
+    margin-top: 0;
+  }
+
+  .manifesto__card {
+    grid-column: 1 / span 6;
+    align-self: end;
+    margin-bottom: 0;
+    padding: 26px;
+  }
+
+  .footer__top {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .section {
+    padding: 74px 0;
+  }
+
+  .manifesto {
+    padding-top: 88px;
+  }
+
+  .membership {
+    padding: 76px 0;
+  }
+
+  .section-head {
+    margin-bottom: 36px;
+  }
+
+  .diff-cell--third {
+    grid-column: span 12;
+  }
+
+  .diff-card--wide {
+    min-height: 0;
+  }
+
+  .diff-card__title {
+    font-size: clamp(2.2rem, 9vw, 3rem);
+  }
+
+  .diff-card--image {
+    min-height: 380px;
+  }
+
+  .exp-visual-wrap {
+    aspect-ratio: 4 / 4.1;
+  }
+
+  .exp-trigger {
+    gap: 12px;
+    padding: 15px 14px;
+  }
+
+  .exp-trigger__num {
+    min-width: 18px;
+  }
+
+  .exp-trigger__name {
+    font-size: clamp(1.75rem, 7.4vw, 2.2rem);
+  }
+
+  .exp-body {
+    padding: 0 16px 22px 46px;
+  }
+
+  .booking-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-steps > div:last-child {
+    border-bottom: 1px solid rgba(242, 238, 228, 0.13);
+  }
+
+  .booking-visual {
+    min-height: 0;
+    aspect-ratio: 4 / 4.2;
+  }
+
+  .hero__visual {
+    max-width: 380px;
+  }
+
+  .spin-badge {
+    top: 16%;
+    left: -8px;
+    transform: scale(0.82);
+  }
+
+  .hero__next {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    width: auto;
+    padding: 14px 16px;
+  }
+
+  .hero__tag {
+    top: 14px;
+    right: 14px;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav__inner {
+    height: 72px;
+  }
+
+  .nav__cta {
+    display: none;
+  }
+
+  .mobile-menu {
+    padding-top: 92px;
+  }
+
+  .mobile-menu__inner {
+    min-height: calc(100svh - 120px);
+  }
+
+  .hero {
+    padding: 104px 0 80px;
+  }
+
+  .hero__title {
+    font-size: clamp(4.4rem, 20vw, 7rem);
+  }
+
+  .hero__kicker {
+    gap: 8px;
+    font-size: 0.62rem;
+  }
+
+  .hero__kicker-rule {
+    display: none;
+  }
+
+  .hero__lede {
+    font-size: 0.96rem;
+  }
+
+  .hero__actions {
+    gap: 10px;
+  }
+
+  .hero__actions .btn--primary {
+    width: 100%;
+  }
+
+  .btn--lg {
+    gap: 12px;
+    padding: 14px 14px 14px 22px;
+    font-size: 0.82rem;
+  }
+
+  .hero__trust {
+    gap: 12px;
+  }
+
+  .avatar {
+    width: 34px;
+    height: 34px;
+  }
+
+  .hero__visual {
+    width: calc(100% - 20px);
+    max-width: 100%;
+    aspect-ratio: 4 / 4.7;
+    margin-left: 10px;
+  }
+
+  .hero__frame {
+    inset: -10px -10px 12px 12px;
+    border-radius: 200px 200px 28px 28px;
+  }
+
+  .hero__photo {
+    border-radius: 200px 200px 24px 24px;
+  }
+
+  .spin-badge {
+    top: 14%;
+    left: -12px;
+    transform: scale(0.72);
+  }
+
+  .hero__next-title {
+    font-size: 1.25rem;
+  }
+
+  .marquee {
+    padding: 14px 0;
+  }
+
+  .marquee__item {
+    gap: 18px;
+    padding-right: 18px;
+  }
+
+  .manifesto__collage {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 42px;
+  }
+
+  .manifesto__main,
+  .manifesto__small,
+  .manifesto__card {
+    grid-column: 1 / -1;
+  }
+
+  .manifesto__main {
+    aspect-ratio: 4 / 3;
+    border-radius: 22px;
+  }
+
+  .manifesto__small {
+    aspect-ratio: 4 / 3.1;
+    margin-top: 0;
+    border-radius: 22px;
+  }
+
+  .manifesto__card {
+    margin-top: 6px;
+    margin-bottom: 0;
+    padding: 24px;
+    border-radius: 22px;
+  }
+
+  .manifesto__card p {
+    max-width: none;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 18px;
+    margin-top: 64px;
+  }
+
+  .stat__label {
+    font-size: 0.64rem;
+  }
+
+  .bonus-card {
+    padding: 22px 20px;
+    border-radius: 24px;
+  }
+
+  .billing-toggle button {
+    padding: 10px 15px;
+  }
+
+  .plans-grid {
+    gap: 14px;
+  }
+
+  .plan {
+    padding: 24px 20px;
+    border-radius: 24px;
+  }
+
+  .plan--featured {
+    padding-top: 60px;
+  }
+
+  .plan__tag {
+    top: 22px;
+    left: 20px;
+    right: auto;
+  }
+
+  .booking-card {
+    padding: 22px 18px;
+    border-radius: 24px;
+  }
+
+  .booking-form {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .booking-success__summary {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-card__title {
+    font-size: 1.85rem;
+  }
+
+  .booking-visual__quote {
+    font-size: 2.2rem;
+  }
+
+  .footer__cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px 20px;
+  }
+
+  .footer__cols > div:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .footer__cta .btn {
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .membership__fine {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .exp-meta {
+    gap: 8px;
+  }
+
+  .exp-meta__value {
+    font-size: 1.35rem;
+  }
+
+  .club-card {
+    border-radius: 24px;
+  }
+
+  .footer__word {
+    margin-top: 36px;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero__title {
+    font-size: clamp(4rem, 19vw, 6rem);
+  }
+
+  .hero__title-serif {
+    letter-spacing: -0.03em;
+  }
+
+  .club-card__foot {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .marquee__track {
+    animation: none !important;
+  }
+
+  .img-kb {
+    inset: 0 !important;
+  }
+}
